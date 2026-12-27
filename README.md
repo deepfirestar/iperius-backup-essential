@@ -62,3 +62,4 @@ Set the email notifications before the first scheduled run, not after you miss a
 Iperius Backup Essential is a product of Enter Software. Screens and terminology can shift between releases, so confirm specifics against the vendor documentation for the version you are running.
 
 <!-- m:474351351d -->
+
